@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-nord-0: #2E3440;
+  --color-nord-1: #3B4252;
+  --color-nord-2: #434C5E;
+  --color-nord-3: #4C566A;
+  --color-nord-4: #D8DEE9;
+  --color-nord-5: #E5E9F0;
+  --color-nord-6: #ECEFF4;
+  --color-nord-7: #8FBCBB;
+  --color-nord-8: #88C0D0;
+  --color-nord-9: #81A1C1;
+  --color-nord-10: #5E81AC;
+  --color-nord-11: #BF616A;
+  --color-nord-12: #D08770;
+  --color-nord-13: #EBCB8B;
+  --color-nord-14: #A3BE8C;
+  --color-nord-15: #B48EAD;
+}
+
+body {
+  @apply bg-nord-6 text-nord-0 font-sans antialiased;
+}
+
+.scandi-card {
+  @apply bg-white border border-nord-4 rounded-lg shadow-sm;
+}
+
+.scandi-input {
+  @apply bg-nord-5 border-none rounded-md px-4 py-2 focus:ring-2 focus:ring-nord-9 outline-none transition-all;
+}
+
+.scandi-button {
+  @apply bg-nord-10 text-white rounded-md px-6 py-2 hover:bg-nord-9 active:scale-95 transition-all font-medium;
+}
